@@ -8,5 +8,5 @@
   <rect width="1200" height="300" fill="#0b0f17"/>
   <polygon points="0,220 1200,100 1200,300 0,300" fill="url(#stripDark)" opacity="0.22"/>
   <text x="50%" y="46%" text-anchor="middle" font-family="Inter, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="46" fill="#00eaff" filter="url(#neon)">Hi, I&apos;m Marcos</text>
-  <text x="50%" y="68%" text-anchor="middle" font-family="Inter, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="22" fill="#cfefff">Frontend &amp; Interactive Web • Three.js • React</text>
+  <text x="50%" y="68%" text-anchor="middle" font-family="Inter, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="22" fill="#cfefff">Full-Stack Dev • React, TypeScript, Python • Applied AI</text>
 </svg>
