@@ -33,7 +33,7 @@ React, TypeScript and Node on the front, Python and PostgreSQL behind it. I like
 What your party promised, and how it actually voted. Five official sources from the Spanish Congress normalised into one schema. The vote JSONs identify deputies by name only, so identity resolution runs as a cascade: alias, then trigrams, then an LLM, then a human review queue. The ideological map ships with a permutation test.
 → [Live Demo](https://www.lentedemocratica.es)
 
-**[Zolarium](https://zolariumapp.com)** — React 18 + Supabase + Node.js + Vercel + Tailwind
+**[Zolarium](https://zolariumapp.com)** — React 19 + Supabase + Node.js + Vercel + Tailwind
 Offline-first PWA and Android app with a 2D vector engine and LLM features. Ships on Google Play. The recommendation engine runs on the device and retrains itself from swipes through a Postgres function. Initial bundle cut from 426 kB to 259 kB with route-level code splitting.
 → [Live Demo](https://zolariumapp.com)
 
